@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&weight=500&size=22&duration=3000&pause=1200&color=8A2BE2&center=true&vCenter=true&width=600&lines=Self-taught+developer;Systems+%7C+Networking+%7C+Security;Proof-of-concept+over+polish" />
+  <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&weight=500&size=22&duration=3000&pause=1200&color=8A2BE2&center=true&vCenter=true&width=600&lines=there's+no+place+like+127.0.0.1;sudo+make+me+a+sandwich;it's+not+a+bug%2C+it's+a+feature;compiles+on+my+machine" />
 </p>
 
 <p align="center">
@@ -45,35 +45,6 @@
 
 ![Networking](https://img.shields.io/badge/-Networking-8A2BE2?style=flat)
 ![Reverse Engineering](https://img.shields.io/badge/-Reverse%20Engineering-8A2BE2?style=flat)
-
----
-
-<p align="center">
-<pre>
-// badr.json
-{
-  "handle"     : "0xbad4",
-  "role"       : "systems & security developer",
-  "languages"  : ["c", "c++", "java", "php", "python"],
-  "web"        : ["html5", "css3", "javascript"],
-  "shell"      : ["bash", "powershell"],
-  "focus"      : ["networking", "reverse engineering", "low-level dev"],
-  "status"     : "building"
-}
-</pre>
-</p>
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xbad4&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=0xbad4&theme=github_dark&hide_border=true" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xbad4&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
-</p>
 
 ---
 
