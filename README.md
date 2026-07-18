@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&weight=500&size=22&duration=3000&pause=1200&color=8A2BE2&center=true&vCenter=true&width=600&lines=there's+no+place+like+127.0.0.1;sudo+make+me+a+sandwich;it's+not+a+bug%2C+it's+a+feature;compiles+on+my+machine" />
-</p>
+<img src="https://readme-typing-svg.demolab.com/?font=Ubuntu+Mono&weight=300&size=22&duration=3000&pause=1200&color=8A2BE2&center=true&vCenter=true&width=600&lines=Software+Engineering;Networking;Cyber+Security" /></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/-Cybersecurity-111111?style=flat" />
