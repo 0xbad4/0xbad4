@@ -1,43 +1,120 @@
-## Selected work
-
 <div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=0xbad4"><img src="https://www.gitskins.com/api/section/hero?username=0xbad4&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101906674%3Fu%3Dee05c3a8b0ca2fc9d4b047cad31d1ab334dcaecf%26v%3D4" alt="0xbad4 hero visual" /></a>
-</p>
+<img src="https://github.com/0xbad4.png" width="112" height="112" alt="0xbad4 avatar" />
 
-<p><b>Freelance developer or consultant</b></p>
+# Badr Eddin Fadel
+### `0xbad4` · Morocco
+
+**Low-level programming · Software engineering · Networking · Cybersecurity**
+
+[![GitHub followers](https://img.shields.io/github/followers/0xbad4?style=flat-square&color=202a28&label=followers)](https://github.com/0xbad4?tab=followers)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?style=flat-square&color=202a28&label=repositories&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2F0xbad4)](https://github.com/0xbad4?tab=repositories)
+[![Stars](https://img.shields.io/github/stars/0xbad4?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=202a28&label=stars)](https://github.com/0xbad4?tab=repositories)
 
 </div>
 
-## The idea behind the work
-
-> Into low level programming, software engineering, networking and cybersecurity.  
-
-- 📍 Based in **Morocco**
-- 👥 **3** followers · **2** following
-
-*Small, useful work over vague claims.*
-
-## Case studies
+---
 
 <table>
-<tr><td width="32%"><b><a href="https://github.com/0xbad4/crafting-interpreter-challenge">crafting-interpreter-challenge</a></b></td><td>Lox interpreter built while working through Part I of Robert Nystrom's Crafting Interpreters — tree-walk implementation in C++.<br/><sub>C++ · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/0xbad4/qonsole">qonsole</a></b></td><td>Qonsole is a lightweight, embeddable virtual terminal emulator built primarily for Linux using Qt and libtsm. While optimized for Unix-like environments, it can also be adapted for Windows with minimal platform-specific changes.<br/><sub>C++ · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/0xbad4/temail">temail</a></b></td><td>A terminal UI for disposable/temporary email providers. <br/><sub>Python · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/0xbad4/fittrack-univ-project">fittrack-univ-project</a></b></td><td>  AI-powered obesity risk tracker — Flask/scikit-learn ML API + Java EE (Servlets/JSP, Maven) frontend, MariaDB storage. University JEE project, 2025/2026.<br/><sub>Java · 0 stars</sub></td></tr>
+<tr><td bgcolor="#55524d"><sub><b>　SIDE A · C</b></sub></td></tr>
+<tr><td bgcolor="#f2ead6">
+
+<table width="100%">
+<tr>
+<td>
+<strong>BADR EDDIN FADEL</strong><br/>
+<sub>Greatest hits, 2026</sub>
+</td>
+<td align="right">
+<img src="https://github.com/0xbad4.png" width="48" alt="0xbad4" />
+</td>
+</tr>
 </table>
 
-## Creative toolkit
+<div align="center">
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `QML` ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) `Makefile` `CMake`
+`◉━━━━━━━━━━━━━━━━━━━━━━━━━━━━◉`
 
-## Make something memorable
+**NOW PLAYING**
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=0xbad4&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101906674%3Fu%3Dee05c3a8b0ca2fc9d4b047cad31d1ab334dcaecf%26v%3D4" alt="0xbad4 social visual" />
-</p>
+`anvil`
 
-<a href="https://github.com/0xbad4">GitHub</a>
+<sub>low-level ideas · code · experiments</sub>
 
-<p align="center"><sub>Badr Eddin Fadel · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=0xbad4">GitSkins</a></sub></p>
+</div>
+</td></tr>
+</table>
+
+<table>
+<tr><td bgcolor="#55524d"><sub><b>　LINER NOTES</b></sub></td></tr>
+<tr><td bgcolor="#f2ead6">
+
+## Badr Eddin Fadel
+
+Into low-level programming, software engineering, networking and cybersecurity. Working on **anvil** right now.
+
+<sub>Morocco　·　<a href="https://github.com/0xbad4">GitHub profile</a>　·　<a href="https://github.com/0xbad4?tab=repositories">All repositories</a></sub>
+
+</td></tr>
+</table>
+
+<table>
+<tr><td bgcolor="#55524d"><sub><b>　SIDE B · THE TRACKS</b></sub></td></tr>
+<tr><td bgcolor="#f2ead6">
+
+| # | TRACK | LISTEN |
+|:--:|---|:--:|
+| 01 | [habijtar](https://github.com/0xbad4/habijtar) | ★ |
+| 02 | [kv-creator](https://github.com/0xbad4/kv-creator) | ★ |
+| 03 | [hyprtodo](https://github.com/0xbad4/hyprtodo) | ★ |
+| 04 | [hyprimgl-appimage-launcher](https://github.com/0xbad4/hyprimgl-appimage-launcher) | ★ |
+| 05 | [anvil](https://github.com/0xbad4/anvil) | ★ |
+| 06 | [lynx](https://github.com/0xbad4/lynx) | ★ |
+| 07 | [docxx](https://github.com/0xbad4/docxx) | ★ |
+
+<sub>Selected tracks from the repositories visible in the reference screenshot. Open the full <a href="https://github.com/0xbad4?tab=repositories">discography</a> for the latest list.</sub>
+
+</td></tr>
+</table>
+
+<div align="center">
+
+[habijtar](https://github.com/0xbad4/habijtar) · [kv-creator](https://github.com/0xbad4/kv-creator) · [hyprtodo](https://github.com/0xbad4/hyprtodo) · [hyprimgl-appimage-launcher](https://github.com/0xbad4/hyprimgl-appimage-launcher) · [anvil](https://github.com/0xbad4/anvil) · [lynx](https://github.com/0xbad4/lynx)
+
+</div>
+
+<table>
+<tr><td bgcolor="#55524d"><sub><b>　GENRES</b></sub></td></tr>
+<tr><td bgcolor="#f2ead6">
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xbad4&layout=compact&hide_border=true&bg_color=f2ead6&title_color=343b37&text_color=343b37&langs_count=8" alt="Most used languages" />
+
+</div>
+
+</td></tr>
+</table>
+
+<table>
+<tr><td bgcolor="#55524d"><sub><b>　EQUALIZER · CONTRIBUTION ACTIVITY</b></sub></td></tr>
+<tr><td bgcolor="#f2ead6">
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=0xbad4&show_icons=true&hide_border=true&bg_color=f2ead6&title_color=343b37&text_color=343b37&icon_color=55524d&include_all_commits=true" height="150" alt="GitHub statistics" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xbad4&bg_color=f2ead6&color=343b37&line=737d72&point=343b37&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+</td></tr>
+</table>
+
+<div align="center">
+
+[GitHub](https://github.com/0xbad4) · [Repositories](https://github.com/0xbad4?tab=repositories) · [Stars](https://github.com/0xbad4?tab=stars)
+
+<sub>Mixtape · tracks are my repos, plays are stars · made with GitHub Markdown</sub>
+
+</div>
